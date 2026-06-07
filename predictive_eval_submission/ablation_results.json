@@ -1,0 +1,77 @@
+{
+  "rows": 220000,
+  "splits": {
+    "item_held_out": {
+      "global_mean_train": 0.5734262954993216,
+      "metrics": {
+        "full_model": {
+          "mean_prediction": 0.5673721740719919,
+          "negative_log_loss": -0.5807043710477806
+        },
+        "remove_benchmark_condition": {
+          "mean_prediction": 0.5709400306251479,
+          "negative_log_loss": -0.5865129933304067
+        },
+        "remove_calibration": {
+          "mean_prediction": 0.5491965886169968,
+          "negative_log_loss": -0.5879092861271094
+        },
+        "remove_item_text": {
+          "mean_prediction": 0.5814167406018294,
+          "negative_log_loss": -0.5860394721901016
+        },
+        "remove_smoothing": {
+          "mean_prediction": 0.5679705916744232,
+          "negative_log_loss": -0.5806073246339596
+        },
+        "remove_subject_mean": {
+          "mean_prediction": 0.568516894471377,
+          "negative_log_loss": -0.5793639326126081
+        },
+        "with_adaptive_labels": {
+          "mean_prediction": 0.5447365796661637,
+          "negative_log_loss": -0.590898521945097
+        }
+      },
+      "split": "item_held_out",
+      "train_rows": 176129,
+      "val_rows": 43871
+    },
+    "random_row": {
+      "global_mean_train": 0.5744481324027554,
+      "metrics": {
+        "full_model": {
+          "mean_prediction": 0.5607398397177344,
+          "negative_log_loss": -0.5646852115827764
+        },
+        "remove_benchmark_condition": {
+          "mean_prediction": 0.5626895350381016,
+          "negative_log_loss": -0.5770888634476942
+        },
+        "remove_calibration": {
+          "mean_prediction": 0.5481881407994681,
+          "negative_log_loss": -0.5641744675653132
+        },
+        "remove_item_text": {
+          "mean_prediction": 0.5711670981471635,
+          "negative_log_loss": -0.5911434541441493
+        },
+        "remove_smoothing": {
+          "mean_prediction": 0.5606624075656289,
+          "negative_log_loss": -0.5646776650770472
+        },
+        "remove_subject_mean": {
+          "mean_prediction": 0.5627533120304967,
+          "negative_log_loss": -0.5646804079387263
+        },
+        "with_adaptive_labels": {
+          "mean_prediction": 0.53492035190711,
+          "negative_log_loss": -0.5954335806519897
+        }
+      },
+      "split": "random_row",
+      "train_rows": 175948,
+      "val_rows": 44052
+    }
+  }
+}

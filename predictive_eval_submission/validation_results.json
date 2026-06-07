@@ -1,0 +1,40 @@
+{
+  "global_mean_train": 0.5734262954993216,
+  "metrics": {
+    "ability_demand": {
+      "mean_prediction": 0.5973748942626055,
+      "negative_log_loss": -0.5908539305968445
+    },
+    "constant_0_62": {
+      "mean_prediction": 0.62,
+      "negative_log_loss": -0.6856901266927478
+    },
+    "factorization_machine": {
+      "mean_prediction": 0.5330628722947257,
+      "negative_log_loss": -0.5998027985964178
+    },
+    "prior_tables": {
+      "mean_prediction": 0.584299610434332,
+      "negative_log_loss": -0.6095367695292797
+    },
+    "tabular_blend_0_15": {
+      "mean_prediction": 0.58051932154423,
+      "negative_log_loss": -0.5995980957935757
+    },
+    "tabular_blend_0_35": {
+      "mean_prediction": 0.5728065481057083,
+      "negative_log_loss": -0.584427102800688
+    },
+    "tabular_blend_0_60": {
+      "mean_prediction": 0.562672050174019,
+      "negative_log_loss": -0.5779632259435274
+    },
+    "train_global_mean": {
+      "mean_prediction": 0.5734262954993216,
+      "negative_log_loss": -0.6816157263543479
+    }
+  },
+  "rows": 220000,
+  "train_rows": 176129,
+  "val_rows": 43871
+}
